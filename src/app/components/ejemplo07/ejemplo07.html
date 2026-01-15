@@ -1,0 +1,6 @@
+<!-- property bound en styles y class -->
+ <div class="pink">Esto es un property bound</div>
+ <div [class.pink]="theme==='pastel'">Esto es un div</div>
+ <div [class.pink]="theme=='dark'">Esto es un div</div>
+ <div [ngClass]="{'bg-red-100':theme==='pastel'}">Esto es un div</div>
+ <div class="{{ theme==='pastel'?'bg-red-100':'' }}"></div>

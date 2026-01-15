@@ -1,14 +1,51 @@
 import { Routes } from '@angular/router';
 import { Ejemplo0 } from './components/ejemplo0/ejemplo0';
-import { Ejemplo1 } from './components/ejemplo1/ejemplo1';
-import { Ejemplo2 } from './components/ejemplo2/ejemplo2';
-import { Ejemplo3 } from './components/ejemplo3/ejemplo3';
-import { Ejemplo3b } from './components/ejemplo3b/ejemplo3b';
+import { Ejemplo01 } from './components/ejemplo01/ejemplo01';
+import { Ejemplo02 } from './components/ejemplo02/ejemplo02';
+import { Ejemplo03 } from './components/ejemplo03/ejemplo03';
+import { Ejemplo03b } from './components/ejemplo03b/ejemplo03b';
+import { Ejemplo04 } from './components/ejemplo04/ejemplo04';
+import { Ejemplo04b } from './components/ejemplo04b/ejemplo04b';
+import { Ejemplo05 } from './components/ejemplo05/ejemplo05';
+import { Ejemplo06 } from './components/ejemplo06/ejemplo06';
+import { Ejemplo07 } from './components/ejemplo07/ejemplo07';
+import { Ejemplo08 } from './components/ejemplo08/ejemplo08';
+import { Ejemplo09 } from './components/ejemplo09/ejemplo09';
+import { Ejemplo10 } from './components/ejemplo10/ejemplo10';
+import { Ejemplo11 } from './components/ejemplo11/ejemplo11';
+import { Ejemplo12Padre } from './components/ejemplo12-padre/ejemplo12-padre';
+import { Ejemplo13Padre } from './components/ejemplo13-padre/ejemplo13-padre';
+import { Ejemplo14 } from './components/ejemplo14/ejemplo14';
+import { Ejemplo14b } from './components/ejemplo14b/ejemplo14b';
+import { Ejercicio01 } from './components/ejercicio01/ejercicio01';
+import { Ejemplo15 } from './components/ejemplo15/ejemplo15';
+import { Ejemplo16 } from './components/ejemplo16/ejemplo16';
+import { Ejemplo17 } from './components/ejemplo17/ejemplo17';
+import { Ejemplo18 } from './components/ejemplo18/ejemplo18';
 
 export const routes: Routes = [
-    {path:'ej0', component: Ejemplo0},
-    {path:'ej1', component: Ejemplo1},
-    {path:'ej2', component: Ejemplo2},
-    {path:'ej3', component: Ejemplo3},
-    {path:'ej3b', component: Ejemplo3b}
+    { path: 'ej0', component: Ejemplo0 },
+    { path: 'ej01', component: Ejemplo01 },
+    { path: 'ej02', component: Ejemplo02 },
+    { path: 'ej03', component: Ejemplo03 },
+    { path: 'ej03b', component: Ejemplo03b },
+    { path: 'ej04', component: Ejemplo04 },
+    { path: 'ej04b', component: Ejemplo04b },
+    { path: 'ej05', component: Ejemplo05 },
+    { path: 'ej06', component: Ejemplo06 },
+    { path: 'ej07', component: Ejemplo07 },
+    { path: 'ej08', component: Ejemplo08 },
+    { path: 'ej09', component: Ejemplo09 },
+    { path: 'ej10', component: Ejemplo10 },
+    { path: 'ej11', component: Ejemplo11 },
+    { path: 'ej12', component: Ejemplo12Padre },
+    { path: 'ej13', component: Ejemplo13Padre },
+    { path: 'ej14', component: Ejemplo14 },
+    { path: 'ej14b', component: Ejemplo14b },
+    { path: 'ej15', component: Ejemplo15 },
+    { path: 'ej16', component: Ejemplo16 },
+    { path: 'ej17', component: Ejemplo17 },
+    { path: 'ej17/:id', component: Ejemplo17 },
+    { path: 'ej18', component: Ejemplo18 },
+    { path: 'ejer01', component: Ejercicio01 }
 ];
