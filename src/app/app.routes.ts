@@ -22,6 +22,7 @@ import { Ejemplo15 } from './components/ejemplo15/ejemplo15';
 import { Ejemplo16 } from './components/ejemplo16/ejemplo16';
 import { Ejemplo17 } from './components/ejemplo17/ejemplo17';
 import { Ejemplo18 } from './components/ejemplo18/ejemplo18';
+import { Ejercicio02 } from './components/ejercicio02/ejercicio02';
 
 export const routes: Routes = [
     { path: 'ej0', component: Ejemplo0 },
@@ -47,5 +48,6 @@ export const routes: Routes = [
     { path: 'ej17', component: Ejemplo17 },
     { path: 'ej17/:id', component: Ejemplo17 },
     { path: 'ej18', component: Ejemplo18 },
-    { path: 'ejer01', component: Ejercicio01 }
+    { path: 'ejer01', component: Ejercicio01 },
+    { path: 'ejer02', component: Ejercicio02 }
 ];
